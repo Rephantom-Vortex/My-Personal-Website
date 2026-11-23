@@ -1,3 +1,5 @@
+<img width="1918" height="1072" alt="Screenshot 2026-10-12 16 53 36" src="https://github.com/user-attachments/assets/efc2fdf6-7abd-45ea-a9e6-646bb012f766" />
+
 # 👋 Hi, I'm Reda Hrimich
 This is my CodeCreator dark-themed personal website that displays my profile, contacts, projects, and hobbies
 
