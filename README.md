@@ -2,24 +2,25 @@
 
 # My name is Reda Hrimich and this is My Personal Website
 I built this dark personal website named CodeCreator to connect all of my hobbies, contacts, and projects in a single spot.
-**You can visit the site live here: 
+You can visit the site live here: 
 ****https://my-bio.boomurl.me/***
+
 # About
 This repository uses HTML and CSS to create a dark portfolio that highlights what is important about me
 
-# Built With 
+# Tools Used
 * **HTML5**
 * **CSS** 
 * **Google Fonts** 
 * **Font Awesome**
 
-# Features 
+# What is Inside the Website 
 - Project Cards with links
 - Hobby Cards
-- Modern and responsive layout
+- A modern layout
 - Profile card with social links
 
-# Contact Me
+# Contacts
 Feel free to reach out to me, cuz I low-key need friends and touch grass
 * **Github:** [@Rephantom-Vortex](https://github.com/Rephantom-Vortex)
 * **Codedex:** [@RephantomOP](https://www.codedex.io/@RephantomOP)
